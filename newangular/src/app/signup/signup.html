@@ -1,0 +1,11 @@
+<div class="container">
+   
+     <h1>Sign<span class="highlight-x">Up</span></h1>
+
+    <input type="text" [(ngModel)]="username" placeholder="username" required><br><br>
+    <input type="email" [(ngModel)]="email" placeholder="email" required><br><br>
+    <input type="password" [(ngModel)]="password" placeholder="password" required><br><br>
+    <button (click)="signup()">Signup</button>
+    <br><br>
+    <p>Already have an account? <a href="login">Login</a></p>
+</div>

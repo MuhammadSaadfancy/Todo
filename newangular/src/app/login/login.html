@@ -1,0 +1,12 @@
+<div class="container">
+   
+ <h1>Log<span class="highlight-x">in</span></h1>
+
+<input type="text" [(ngModel)]="username"   placeholder="username" class="logininput">
+<br><br>
+<input type="password" [(ngModel)]="password"  placeholder="password" class="logininput">
+<br><br>
+<button (click)="login()">login</button>
+<br><br>
+<p>Don’t have an account? <a routerLink="/signup">Signup</a></p>
+</div>

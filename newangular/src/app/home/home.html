@@ -1,0 +1,23 @@
+
+<div class="container">
+    <button (click)="logout()" class="logout">Logout</button>
+    <h1 >To Do  </h1>
+<div class="input">
+    <input type="text" [(ngModel)]="task" placeholder="Add Task">
+    <button (click)="add()">Add Task</button>
+</div>
+<ul>
+    <li *ngFor="let t of tasks; let i = index">
+        <div>
+      <strong>{{ t.text }}</strong><br>
+      <small>{{ t.day }} - {{ t.date }}</small>
+    </div>
+        <button (click)="deleteTask(i)">Delete</button>
+    </li>
+</ul>
+
+
+
+
+
+</div>
